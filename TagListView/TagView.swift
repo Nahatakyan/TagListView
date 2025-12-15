@@ -169,6 +169,7 @@ open class TagView: UIButton {
     
     private func setupView() {
         titleLabel?.lineBreakMode = titleLineBreakMode
+        titleLabel?.adjustsFontSizeToFitWidth = true
 
         frame.size = intrinsicContentSize
         addSubview(removeButton)
